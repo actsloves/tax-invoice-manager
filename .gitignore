@@ -1,0 +1,21 @@
+# 실데이터가 저장소에 들어가지 않도록
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.bak*
+output/
+uploads/
+data/
+*.xls
+*.xlsx
+*.csv
+# 체험용 가짜 샘플만 예외
+!sample_data/*.xlsx
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+~$*
+.streamlit/secrets.toml
